@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weatherly - Weather Forecast</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="main-container">
+
+        <!-- Header -->
+        <header>
+            <div class="logo">☀️ Weatherly</div>
+            <p id="date">Today's Weather</p>
+        </header>
+
+        <!-- Search Section -->
+        <section class="search-section">
+            <h1>Discover the Weather</h1>
+            <p>Find out what's happening in your city today!</p>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Enter city name..."
+                >
+
+                <button onclick="getWeather()">Search</button>
+            </div>
+
+            <p id="message"></p>
+        </section>
+
+        <!-- Current Weather -->
+        <section class="weather-card">
+
+            <div class="weather-info">
+                <h2 id="cityName">Your City</h2>
+                <p id="condition">Search your city to see weather</p>
+
+                <h1 id="temperature">--°C</h1>
+
+                <p id="feelsLike">Feels like --°C</p>
+            </div>
+
+            <div class="weather-icon" id="weatherIcon">
+                🌤️
+            </div>
+
+        </section>
+
+        <!-- Weather Details -->
+        <h2 class="section-heading">Today's Highlights</h2>
+
+        <section class="details-grid">
+
+            <div class="detail-card pink">
+                <span>💧</span>
+                <p>Humidity</p>
+                <h2 id="humidity">--%</h2>
+            </div>
+
+            <div class="detail-card blue">
+                <span>🌬️</span>
+                <p>Wind Speed</p>
+                <h2 id="wind">-- km/h</h2>
+            </div>
+
+            <div class="detail-card yellow">
+                <span>🌡️</span>
+                <p>Pressure</p>
+                <h2 id="pressure">-- hPa</h2>
+            </div>
+
+            <div class="detail-card purple">
+                <span>☀️</span>
+                <p>UV Index</p>
+                <h2 id="uv">--</h2>
+            </div>
+
+        </section>
+
+        <!-- 5 Day Forecast -->
+        <h2 class="section-heading">5 Days Forecast</h2>
+
+        <section class="forecast-grid" id="forecast">
+            <p>Search a city to see the forecast.</p>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>Made with ❤️ | Weatherly 2026</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
